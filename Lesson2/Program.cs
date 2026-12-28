@@ -6,6 +6,7 @@ class ProgaramLeson2
 {
    static void Main(string[] args)
     {
+      //Задача 1 
         Console.Write("Введите N:");
         int n = int.Parse(Console.ReadLine());
         for (int i=1;i<=n;i++ )
@@ -17,9 +18,62 @@ class ProgaramLeson2
 
             }
             Console.Write(i);
-          
-        }
+          //Задача 2
+                   int result = 0;
+        Console.Write("Введите N:");
+        int n = int.Parse(Console.ReadLine());
+        for (int i =0; i<=n; i++)
+        {
+            
+            result+=i;
 
+           
+        }
+        Console.Write(result);
+        }
+         //Задача 3
+              int count = 0;
+        Console.Write("Введите N:");
+        int n = int.Parse(Console.ReadLine());
+        for (int i =1; i<=n; i++)
+        {
+            
+            if (i % 2 == 0)
+            {
+                count +=1;
+
+            }
+           
+        }
+        Console.Write(count);
+        //Задача 4
+                 int count = 0;
+        Console.Write("Введите K:");
+        int k = int.Parse(Console.ReadLine());
+        int i = 1;
+        int result = 0;
+        while (i <= 10)
+        {
+
+
+            result = k * i;
+            Console.WriteLine($"{k} x {i} = {result}");
+            i++;
+        }   
+        //Задача 5
+              int count = 0;
+        Console.Write("Введите N:");
+        int n = int.Parse(Console.ReadLine());
+        long result = 1;
+        Console.Write("N!=");
+        for (long i = 1; i <= n; i++)
+        {
+            
+            result = result * i;
+        }
+        Console.Write(result);
+        //Задача 6
+      
     }
 }
 
