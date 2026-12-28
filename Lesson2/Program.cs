@@ -73,6 +73,40 @@ class ProgaramLeson2
         }
         Console.Write(result);
         //Задача 6
+                 int result = 0;
+        Console.Write("Введите N:");
+        int n = int.Parse(Console.ReadLine());
+        if (n==0)
+        {
+            Console.WriteLine(1);
+            return;
+        }
+        while (n > 0)
+        {
+            n = n / 10;
+            result+=1;
+        }
+        Console.WriteLine(result);
+        //Задача 7
+              int result = 0;
+        Console.Write("Введите N:");
+        int n = int.Parse(Console.ReadLine());
+        if (n==0)
+        {
+            Console.WriteLine(0);
+            return;
+        }
+        while (n > 0)
+        {
+            
+            
+            result= result + (n % 10); 
+            n = n / 10;
+
+            
+        }
+        Console.WriteLine(result);
+       //Задача 8
       
     }
 }
