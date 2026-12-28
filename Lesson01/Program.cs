@@ -65,9 +65,9 @@ class Program
         double total = double.Parse(Console.ReadLine());
         double result = 0;
 
-        if (total > 5000)
+        if (total >= 5000)
             result = total - total * 0.15;
-        else if (total > 1500)
+        else if (total >= 1500)
             result = total - total * 0.10;
         else
             result = total;
