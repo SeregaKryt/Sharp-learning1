@@ -36,7 +36,7 @@ class Program
         else
             Console.WriteLine("нечётное");
 
-        // Задача 4 (исправлено: два независимых if вместо else if)
+        // Задача 4 
         Console.Write("Введите первое число: ");
         int n1 = int.Parse(Console.ReadLine());
         Console.Write("Введите второе число: ");
@@ -51,7 +51,7 @@ class Program
             max = n3;
         Console.WriteLine(max);
 
-        // Задача 5 (исправлено: полная проверка високосного года)
+        // Задача 5
         Console.Write("Введите год: ");
         int year2 = int.Parse(Console.ReadLine());
 
@@ -60,7 +60,7 @@ class Program
         else
             Console.WriteLine("Обычный");
 
-        // Задача 6 (исправлено: скидка по границам, > 1500 → от 1501; > 5000 → от 5001)
+        // Задача 6 
         Console.Write("Введите сумму: ");
         double total = double.Parse(Console.ReadLine());
         double result = 0;
@@ -83,7 +83,7 @@ class Program
         Console.WriteLine(9 / 10);   // прогноз: 0 | факт: 0
         Console.WriteLine(9 % 10);   // прогноз: 9 | факт: 9
 
-        // Задача 8 (имена переменных на английском)
+        // Задача 8 
         Console.Write("Введите трёхзначное число: ");
         int num = int.Parse(Console.ReadLine());
 
