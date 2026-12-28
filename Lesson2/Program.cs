@@ -107,7 +107,43 @@ class ProgaramLeson2
         }
         Console.WriteLine(result);
        //Задача 8
-      
+              int result = 0;
+        Console.Write("Введите N:");
+        int n = int.Parse(Console.ReadLine());
+  
+        while (n > 0)
+        {
+            result = result * 10 + (n % 10);
+            n=n / 10;
+        }
+        Console.WriteLine(result);
+       //Задача 9
+              long result = 1;
+        Console.Write("Введите А:");
+        int a = int.Parse(Console.ReadLine());
+        Console.Write("Введите Б:");
+        int b = int.Parse(Console.ReadLine());
+        for(int i = 0; i<b; i++)
+        {
+            result = result * a;
+        }
+
+        Console.WriteLine(result);
+      //Задача 10 
+              Console.Write("Введите N:");
+        int n = int.Parse(Console.ReadLine());
+        for (int i = n; i >= 1; i--)
+        {
+
+            
+            
+                Console.Write(i+" ");
+
+            
+            
+
+        }
+        Console.Write("Старт!");
     }
 }
 
