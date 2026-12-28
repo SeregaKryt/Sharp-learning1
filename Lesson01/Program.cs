@@ -67,7 +67,7 @@ class Program
 
         if (total >= 5000)
             result = total - total * 0.15;
-        else if (total >= 1500)
+        else if (total >= 1000)
             result = total - total * 0.10;
         else
             result = total;
